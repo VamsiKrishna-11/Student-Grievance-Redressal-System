@@ -1,0 +1,41 @@
+[
+    {
+        "time": "2026-04-07 16:41",
+        "student": "Vamsi Krishna",
+        "issue": "The hostel internet is slow.",
+        "resolved": false
+    },
+    {
+        "time": "2026-04-07 16:51",
+        "student": "Vamsi Krishna",
+        "issue": "The hostel internet is slow.",
+        "resolved": false
+    },
+    {
+        "time": "2026-04-07 17:12",
+        "student": "Vamsi Krishna",
+        "issue": "The hostel internet is slow.",
+        "resolved": false
+    },
+    {
+        "time": "2026-04-08 16:50",
+        "id": "15485",
+        "student": "Vamsi Krishna",
+        "issue": "hostel wifi",
+        "status": "Pending"
+    },
+    {
+        "time": "2026-04-08 16:51",
+        "id": "2500040191",
+        "student": "Ram",
+        "issue": "food",
+        "status": "Pending"
+    },
+    {
+        "time": "2026-04-08 17:03",
+        "id": "2500048796",
+        "student": "krishna",
+        "issue": "academics",
+        "status": "Pending"
+    }
+]
