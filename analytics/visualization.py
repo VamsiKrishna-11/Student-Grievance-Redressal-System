@@ -3,7 +3,8 @@ import pandas as pd
 
 def generate_charts():
     try:
-        df = pd.read_csv("data/grievances.csv")
+        # Change 'grievances.csv' to 'grievance_report.csv'
+        df = pd.read_csv("data/grievance_report.csv")
         
         # 1. Bar Chart: Grievances per Student
         plt.figure(figsize=(10, 6))
