@@ -51,5 +51,19 @@
         "student": "hello",
         "issue": "wwoww",
         "status": "Pending"
+    },
+    {
+        "time": "2026-04-16 07:33",
+        "id": "2500040055",
+        "student": "Pradeep",
+        "issue": "hostel wifi not working",
+        "status": "Pending"
+    },
+    {
+        "time": "2026-04-16 07:34",
+        "id": "2500040191",
+        "student": "vamsi",
+        "issue": "Issues with academics",
+        "status": "Pending"
     }
 ]
