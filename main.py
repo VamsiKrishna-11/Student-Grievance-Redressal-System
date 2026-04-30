@@ -40,7 +40,7 @@ def get_verified_input():
             return name, roll_id
         except GrievanceValidationError as e:
             # Week 11: Catching the custom error and showing it to the user
-            print(f"❌ Input Error: {e}")
+            print(f"Input Error: {e}")
             print("Please try again.\n")
 
 
@@ -91,7 +91,6 @@ def main():
     all_records.append(new_entry)
     save_data(all_records)
     export_to_csv(all_records)
-    # At the end of your main() function or as a menu option:
     if input("\nView Analytics Dashboard? (y/n): ").lower() == 'y':
         generate_charts()
 
